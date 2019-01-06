@@ -57,6 +57,14 @@
 - KZ80、SBC80シリーズでCP/M 2.2を稼働させるための移植方法については以下にまとめました。
   - https://github.com/kuninet/KZ80_CPM/wiki/KZ80%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%80%81SBC8080-8085%E3%81%A7CP-M
 
+## 謝辞
+- Grant Searle さま
+  - いつも各種マイコンに関する有益な情報をWeb上に公開いただきありがとうございます。
+- ‏ @vintagechips さま
+  - SBCシリーズをはじめ様々なマイコンのハード/ソフトを提供いただき活用させていただいています。
+- @tomi9tw さま 
+  - REV2基板の作成にあたりCFカードコネクタフットプリントをご提供をいただきました。またCFカードのTrueIDE対応情報をいただきました。
+
 ## 参考URL
 - CP/M on breadboard
   - http://searle.hostei.com/grant/cpm/
